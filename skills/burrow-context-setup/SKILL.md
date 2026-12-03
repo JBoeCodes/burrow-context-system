@@ -1,11 +1,11 @@
 ---
-name: hollow-context-setup
-description: Set up the Hollow Context System, a small plain-Markdown context folder (INDEX.md plus four personal files, a notes folder, and optional computer, project, and team layers) that gives every AI tool the same background, tone, and rules. Use when the user asks to set up, initialize, or organize their AI context, personal instructions, or memory files.
+name: burrow-context-setup
+description: Set up the Burrow Context System, a small plain-Markdown context folder (INDEX.md plus four personal files, a notes folder, and optional computer, project, and team layers) that gives every AI tool the same background, tone, and rules. Use when the user asks to set up, initialize, or organize their AI context, personal instructions, or memory files.
 ---
 
-# Hollow Context System Setup
+# Burrow Context System Setup
 
-Self-contained. The full guide (`START-HERE.md`) and copy-as-is files (`starter/`) live at the Hollow Context System repository if the user has it; use them when available.
+Self-contained. The full guide (`START-HERE.md`) and copy-as-is files (`starter/`) live at the Burrow Context System repository if the user has it; use them when available.
 
 ## 1. Check what you can do
 

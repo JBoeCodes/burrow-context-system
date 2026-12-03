@@ -1,6 +1,6 @@
-# hollow-context-system
+# burrow-context-system
 
-A minimal, model-agnostic, harness-agnostic starter for the Hollow Context System, usable by non-technical chat-app users and by coding agents.
+A minimal, model-agnostic, harness-agnostic starter for the Burrow Context System, usable by non-technical chat-app users and by coding agents.
 
 ## If a user gave you this repository to set up their context
 
@@ -17,7 +17,7 @@ A minimal, model-agnostic, harness-agnostic starter for the Hollow Context Syste
 - `extras/`: optional `home/`, `project/`, `org/`, and `pointers/`.
 - `examples/`: one fictional filled-in folder, plus the same facts as a single `my-context.md`.
 - `docs/`: `THE-FOUR-LAYERS.md`, `STORAGE-OPTIONS.md`, `CONNECTING-TOOLS.md`, `KEEPING-IT-FRESH.md`, `BUILD_LOG.md`.
-- `skills/hollow-context-setup/SKILL.md`: self-contained Agent Skill (no links outside its folder).
+- `skills/burrow-context-setup/SKILL.md`: self-contained Agent Skill (no links outside its folder).
 
 ## Maintaining this repository
 

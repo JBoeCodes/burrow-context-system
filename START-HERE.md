@@ -1,10 +1,10 @@
-# Hollow Context System: Start Here
+# Burrow Context System: Start Here
 
 **Using Claude, ChatGPT, or Gemini in a chat app or browser?** Use [`CHAT-APPS.md`](CHAT-APPS.md) instead. It is shorter and built for apps that cannot open folders.
 
 **Using an AI that can read and write files on your computer** (Claude Code, Codex, Cursor, Gemini CLI, Antigravity, Claude Desktop with a local-files extension, or similar)? Give it this file, or this whole folder, and say:
 
-> Follow START-HERE.md and set up my Hollow Context System.
+> Follow START-HERE.md and set up my Burrow Context System.
 
 Setup takes about 10 minutes.
 
@@ -12,7 +12,7 @@ Setup takes about 10 minutes.
 
 ## Instructions for the AI assistant
 
-You are helping one person set up a **Hollow Context System**: a small folder of plain Markdown files that gives every AI tool they use the same background, tone, and rules.
+You are helping one person set up a **Burrow Context System**: a small folder of plain Markdown files that gives every AI tool they use the same background, tone, and rules.
 
 **First, check what you can do.** If you cannot read and write files on the user's computer, stop here and follow the chat-app flow instead: use [`CHAT-APPS.md`](CHAT-APPS.md) if you have it; otherwise interview the user (Step 2, Batch B) and produce one `my-context.md` file (sections: Identity, Communication, Guardrails, Decisions, Notes; under about 60 lines) plus short Project instructions telling the app to read that file, follow its Guardrails first, and hand back the complete updated file whenever the user says "remember this."
 

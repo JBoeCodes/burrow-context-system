@@ -28,12 +28,12 @@ Newest entry on top. Format: date, what changed, why, how verified.
 - **What changed:**
   - Replaced the script-heavy, multi-machine, workspace-coupled initial scaffold (76 files) with a lean, pure-Markdown starter repository (~28 files) centered on a single self-contained entry point (`START-HERE.md`).
   - Removed bundled Python sync, init, and scanner tools, OS schedulers, and workspace-manager wiring so anyone (including non-technical Claude Desktop and ChatGPT Desktop users with no GitHub or coding background) can drop `START-HERE.md` into any AI and start in 5 minutes using a local folder, cloud drive (iCloud/Google Drive/OneDrive/Dropbox), or private Git repo.
-  - Added plain-English guides (`docs/THE-FOUR-LAYERS.md`, `docs/STORAGE-OPTIONS.md`, `docs/CONNECTING-TOOLS.md`, `docs/KEEPING-IT-FRESH.md`), minimal `templates/`, a complete filled-in fictional example (`examples/`), and a lightweight `skills/hollow-context-setup/SKILL.md`.
-- **Why:** Keep the Hollow Context System minimal, approachable for non-coders and developers alike, and free of opinionated syncing/multi-machine/composer machinery so users can grow their own workflows on top.
+  - Added plain-English guides (`docs/THE-FOUR-LAYERS.md`, `docs/STORAGE-OPTIONS.md`, `docs/CONNECTING-TOOLS.md`, `docs/KEEPING-IT-FRESH.md`), minimal `templates/`, a complete filled-in fictional example (`examples/`), and a lightweight `skills/burrow-context-setup/SKILL.md`.
+- **Why:** Keep the Burrow Context System minimal, approachable for non-coders and developers alike, and free of opinionated syncing/multi-machine/composer machinery so users can grow their own workflows on top.
 - **How verified:** Verified all `INDEX.md` files under 2,048 bytes, all internal Markdown links resolve cleanly, zero em/en dashes, zero personal or company leaks, and zero GitHub Actions workflows.
 
 ## 2026-11-21: Initial repository creation
 
-- **What changed:** Created initial `hollow-context-system` repository with four-layer docs, templates, and tooling.
-- **Why:** Package the Hollow Context System for sharing.
+- **What changed:** Created initial `burrow-context-system` repository with four-layer docs, templates, and tooling.
+- **Why:** Package the Burrow Context System for sharing.
 - **How verified:** Initial unit tests and leak checks passed prior to simplification.
