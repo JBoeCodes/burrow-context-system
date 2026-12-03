@@ -1,6 +1,6 @@
 # Example Context Folder (Fictional)
 
-What a finished Hollow Context System looks like for one fictional person, Maya Patel, an operations manager who is not a developer. Notice how short every file is.
+What a finished Burrow Context System looks like for one fictional person, Maya Patel, an operations manager who is not a developer. Notice how short every file is.
 
 - [`INDEX.md`](INDEX.md): the table of contents any AI reads first.
 - [`me/`](me/): the four personal files.

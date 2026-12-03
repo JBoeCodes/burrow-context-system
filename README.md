@@ -1,4 +1,4 @@
-# Hollow Context System
+# Burrow Context System
 
 Give any AI assistant the same background about you, your work, and your preferences, without getting locked into one app.
 
@@ -8,7 +8,7 @@ It is a small folder of plain text files. No code, no special software, and no G
 
 - **Using Claude, ChatGPT, or Gemini in an app or browser?** Open [`CHAT-APPS.md`](CHAT-APPS.md), copy the prompt at the bottom into a new chat, and follow the six steps. About 10 minutes.
 - **Using an AI that can work with files on your computer** (Claude Code, Codex, Cursor, Gemini CLI, Antigravity, or Claude Desktop with a local-files extension)? Give it this folder or [`START-HERE.md`](START-HERE.md) and say:
-  > Follow START-HERE.md and set up my Hollow Context System.
+  > Follow START-HERE.md and set up my Burrow Context System.
 
 The AI asks a few plain-English questions, drafts your files for you to approve, and shows you how to connect the tools you use.
 
@@ -43,7 +43,7 @@ A short table of contents, `INDEX.md` (about 25 lines), tells the AI what each f
 ## For developers
 
 - Works with any model (plain Markdown), any agent harness or IDE (one pointer file per tool), and any workspace manager. No daemons, scripts, or sync machinery.
-- [`skills/hollow-context-setup/`](skills/hollow-context-setup/SKILL.md) is a self-contained Agent Skill you can copy into `~/.claude/skills/` or `~/.agents/skills/`.
+- [`skills/burrow-context-setup/`](skills/burrow-context-setup/SKILL.md) is a self-contained Agent Skill you can copy into `~/.claude/skills/` or `~/.agents/skills/`.
 - Ideas for adding sync, team review, and secret checks on top: [`docs/KEEPING-IT-FRESH.md`](docs/KEEPING-IT-FRESH.md#for-developers).
 
 ## License

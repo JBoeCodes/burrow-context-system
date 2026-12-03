@@ -29,7 +29,7 @@ If you later start using a tool that can read folders (Claude Code, Codex, Curso
 ## The prompt to paste
 
 ```text
-Help me set up my "Hollow Context System": one plain text file, my-context.md, that I will upload to a Project (or Gem) so every chat there starts knowing me.
+Help me set up my "Burrow Context System": one plain text file, my-context.md, that I will upload to a Project (or Gem) so every chat there starts knowing me.
 
 How to work with me:
 - Use plain everyday words. I may not be technical.
